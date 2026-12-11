@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src https: http: data:">
+<title>Nexora</title>
+<link rel="stylesheet" href="chrome.css">
+</head>
+<body>
+<header id="strip">
+  <div id="tabs" role="tablist"></div>
+  <button id="new" title="New tab (⌘T)" aria-label="New tab">+</button>
+</header>
+<div id="bar">
+  <div id="navgroup">
+    <button id="back" title="Back (⌘[)" aria-label="Back">‹</button>
+    <button id="fwd" title="Forward (⌘])" aria-label="Forward">›</button>
+    <button id="reload" title="Reload (⌘R)" aria-label="Reload">↻</button>
+  </div>
+  <button id="home" title="Home (⇧⌘H)" aria-label="Home">◆</button>
+  <input id="url" type="text" spellcheck="false" autocomplete="off" placeholder="Search or enter address">
+</div>
+<script src="chrome.js"></script>
+</body>
+</html>

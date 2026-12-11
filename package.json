@@ -1,0 +1,9 @@
+{
+  "name": "nexora",
+  "productName": "Nexora",
+  "version": "1.0.0",
+  "description": "A lightweight browser built around the Nexora start page.",
+  "main": "src/main.js",
+  "author": "Nexora",
+  "license": "UNLICENSED"
+}
